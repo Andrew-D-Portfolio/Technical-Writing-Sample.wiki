@@ -12,10 +12,6 @@
 # Day-to-Day <Car_Auction> Maintenance
 * Module URLs and Overview
 * [Live Auction Support](live-auction-support)
-* Beanstalk Deployment
-* CPanel URLs and Navigation
-* SSH into servers
-* Twilio SMS Messaging
 * Sentry IO for Vehicle Intake App
 
 # Setup and Onboarding
@@ -26,6 +22,3 @@
 # Common Tasks and Troubleshooting
 * [Whitelist an IP Address](whitelist-ip-address)
 * Modify PHP Settings in a Server
-* Upload <Insurance_Partner> Purchase Slips
-* <Third_Party> Assignment Failed
-* <Insurance_Partner> Login Issues
