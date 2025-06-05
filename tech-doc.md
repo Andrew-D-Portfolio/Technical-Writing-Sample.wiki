@@ -1,4 +1,5 @@
 # For Demonstration Purposes, not every example has a related page.
+# This page is a developer wiki made for a car auction website, containing steps for regular maintenance tasks and troubleshooting. This wiki was hosted on git and made accessible to all developers on the project.
 ### <Car_Auction> Homepage is a simple list of other pages for accessibility.
 # Azure Key Vault
 * Passwords for all accounts and SSH users can be found on Microsoft Azure. Search for Key Vault. Search for the <vault_name> key vault in Azure Portal.
